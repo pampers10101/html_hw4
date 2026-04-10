@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="hw2.css">
+</head>
+<body>
+<div class="demo-container">
+  <h2>Inputs</h2>
+  <div class="section">
+    <div class="row">
+      <div class="input-wrapper">
+        <input type="text" class="input" placeholder="Enter some text" value="">
+      </div>
+      <div class="input-wrapper">
+        <input type="text" class="input-valid" value="valid text">
+        <span class="input-icon">✓</span>
+      </div>
+      <div class="input-wrapper">
+        <input type="text" class="input-invalid" value="invalid text">
+        <span class="input-icon">✕</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Check boxes</h2>
+  <div class="section">
+    <div class="inline-group">
+      <label class="checkbox-custom">
+        <input type="checkbox" checked>
+        <span class="checkmark"></span>
+        Subscribe
+      </label>
+      <label class="checkbox-custom">
+        <input type="checkbox">
+        <span class="checkmark"></span>
+        Subscribe
+      </label>
+    </div>
+  </div>
+
+  <h2>Radio buttons</h2>
+  <div class="section">
+    <div class="inline-group">
+      <span style="margin-right: 0.5rem; font-weight: 500;">Gender:</span>
+      <label class="radio-custom">
+        <input type="radio" name="gender" checked>
+        <span class="radiomark"></span>
+        Male
+      </label>
+      <label class="radio-custom">
+        <input type="radio" name="gender">
+        <span class="radiomark"></span>
+        Female
+      </label>
+    </div>
+  </div>
+
+  <h2>Buttons</h2>
+  <div class="section">
+    <div class="buttons-demo">
+      <button class="btn btn-success">Active</button>
+      <button class="btn btn-success">Hover</button>
+      <button class="btn btn-danger">Danger</button>
+      <button class="btn btn-danger">Hover</button>
+      <button class="btn" disabled>Disabled</button>
+    </div>
+    <div style="margin-top: 1.2rem;">
+      <button class="btn-icon btn-icon-success">+</button>
+      <button class="btn-icon btn-icon-danger">−</button>
+    </div>
+  </div>
+
+  <h2>Text area</h2>
+  <div class="section">
+    <textarea class="textarea" rows="3" placeholder="Enter some text..."></textarea>
+  </div>
+</div>
+</body>
+</html>

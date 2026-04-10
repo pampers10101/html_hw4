@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration form</title>
+  <link rel="stylesheet" href="hw3.css">
+</head>
+<body>
+  <div class="form-wrapper">
+    <div class="form-row">
+      <div class="form-block registration">
+        <h2>Registration form</h2>
+        <div class="input-group">
+          <span class="input-icon"><img src="icons/2.webp"></span>
+          <input type="text" placeholder="Username">
+        </div>
+        <div class="input-group">
+          <span class="input-icon"><img src="icons/1.png"></span>
+          <input type="email" placeholder="Email address">
+        </div>
+        <div class="input-group">
+          <span class="input-icon"><img src="icons/3.png"></span>
+          <input type="password" placeholder="Password">
+        </div>
+        <div class="input-group">
+          <input type="password" placeholder="Confirm password">
+        </div>
+      </div>
+
+      <div class="form-block personal">
+        <h2>Personal details</h2>
+        <div class="row-2">
+          <div class="input-group">
+            <input type="text" placeholder="First name">
+          </div>
+          <div class="input-group">
+            <input type="text" placeholder="Last name">
+          </div>
+        </div>
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="gender" checked> Male
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="gender"> Female
+          </label>
+        </div>
+        <div class="input-group">
+          <input type="text" placeholder="mm/dd/yyyy">
+        </div>
+      </div>
+    </div>
+
+    <div class="agreement-block">
+      <label class="checkbox-label">
+        <input type="checkbox"> I want to receive news and special offers
+      </label>
+      <label class="checkbox-label">
+        <input type="checkbox"> I agree with the Terms and Conditions
+      </label>
+    </div>
+    <button type="submit" class="submit-btn">Create account</button>
+  </div>
+</body>
+</html>

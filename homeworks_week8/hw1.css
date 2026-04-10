@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  padding: 1rem;
+}
+
+.card-form {
+  background: #43bfd0;
+  width: 100%;
+  max-width: 460px;
+  border-radius: 32px;
+  box-shadow: 0 20px 35px -8px rgba(0, 20, 30, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  overflow: hidden;
+}
+
+.card-header {
+  background: #e46e1f;
+  padding: 1.5rem 2rem 1.2rem 2rem;
+}
+
+.card-header h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: white;
+  text-transform: uppercase;
+  word-spacing: 2px;
+  margin: 0;
+  border-left: none;
+}
+
+.card-body {
+  padding: 0.5rem 0 1rem 0;
+}
+
+.field {
+  margin: 0 2rem 1.5rem 2rem;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #5b6f82;
+  margin-bottom: 0.35rem;
+  margin-left: 0.2rem;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: #43bfd0;
+  border-radius: 18px;
+  padding: 0.1rem 0.1rem 0.1rem 1.2rem;
+  border: 2px solid #6672de;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.input-wrapper:focus-within {
+  border-color: #4754ce;
+  box-shadow: 0 0 0 4px rgba(42, 125, 225, 0.12);
+  background: #7466d1;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 0.9rem 1.2rem 0.9rem 0.2rem;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1e2b3c;
+  outline: none;
+  font-family: inherit;
+  letter-spacing: 0.3px;
+}
+
+.input-wrapper input::placeholder {
+  color: #000000;
+  font-weight: 400;
+  font-size: 0.95rem;
+  opacity: 0.7;
+}
+
+.cvv-input::placeholder {
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #7e8c9c;
+}
+
+.row {
+  display: flex;
+  gap: 1.2rem;
+  margin: 0 2rem;
+  align-items: flex-end;
+}
+
+.half {
+  flex: 1;
+  margin: 0;
+}
+
+.note {
+  margin: 1.8rem 2rem 0 2rem;
+  text-align: right;
+  font-size: 1rem;
+  color: #000000;
+  border-top: 1px dashed #cdd9e3;
+  padding-top: 1rem;
+}
